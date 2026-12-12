@@ -1,0 +1,43 @@
+# Mate para ML
+
+> Repaso visual e interactivo de matemáticas para Machine Learning, IA y redes neuronales.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate/curso-completo.md
+
+## Etapa 1 · Bases
+
+- [01. Aritmética y razones](https://aaramirez.github.io/mate/01-aritmetica.md)
+- [02. Notación sin miedo](https://aaramirez.github.io/mate/02-notacion.md)
+- [03. Funciones](https://aaramirez.github.io/mate/03-funciones.md)
+
+## Etapa 2 · Álgebra lineal
+
+- [04. Vectores](https://aaramirez.github.io/mate/04-vectores.md)
+- [05. Matrices](https://aaramirez.github.io/mate/05-matrices.md)
+
+## Etapa 3 · Cálculo y probabilidad
+
+- [06. Límites y continuidad](https://aaramirez.github.io/mate/06-limites.md)
+- [07. Derivadas](https://aaramirez.github.io/mate/07-derivadas.md)
+- [08. Integrales](https://aaramirez.github.io/mate/08-integrales.md)
+- [09. Probabilidad](https://aaramirez.github.io/mate/09-probabilidad.md)
+
+## Etapa 4 · Aprender de los datos
+
+- [10. Descenso del gradiente](https://aaramirez.github.io/mate/10-gradiente.md)
+- [11. Regresión y error](https://aaramirez.github.io/mate/11-regresion.md)
+- [12. Modelos clásicos de ML](https://aaramirez.github.io/mate/12-modelos.md)
+
+## Etapa 5 · Redes neuronales
+
+- [13. La neurona y la red](https://aaramirez.github.io/mate/13-neurona.md)
+- [14. Redes convolucionales](https://aaramirez.github.io/mate/14-cnn.md)
+- [15. Cómo funciona un LLM](https://aaramirez.github.io/mate/15-llm.md)
+
+## Etapa 6 · Agentes que deciden
+
+- [16. Agentes](https://aaramirez.github.io/mate/16-agentes.md)
+- [17. Aprendizaje por refuerzo](https://aaramirez.github.io/mate/17-refuerzo.md)
+- [Canales y plan](https://aaramirez.github.io/mate/recursos.md)
